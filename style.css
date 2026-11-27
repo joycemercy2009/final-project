@@ -1,0 +1,544 @@
+
+/* =====================================
+   1. General Styling
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f4f7fc;
+    color: #243047;
+    line-height: 1.6;
+}
+
+/* =====================================
+   2. Header
+===================================== */
+
+.header {
+    height: 75px;
+    background: #ffffff;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 7%;
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: 750;
+    color: #303c91;
+}
+
+.logo-icon {
+    color: #7657e8;
+    font-size: 28px;
+}
+
+.header-tag {
+    background: #eeeaff;
+    color: #7053d6;
+    padding: 7px 16px;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: 600;
+}
+
+/* =====================================
+   3. Main Container
+===================================== */
+
+.container {
+    max-width: 1250px;
+    width: 90%;
+    margin: auto;
+}
+
+/* =====================================
+   4. Hero Section
+===================================== */
+
+.hero {
+    text-align: center;
+    padding: 45px 10px 35px;
+}
+
+.subtitle {
+    color: #7657e8;
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 2px;
+}
+
+.hero h1 {
+    font-size: clamp(28px, 4vw, 40px);
+    margin: 8px 0;
+    color: #202b50;
+}
+
+.hero p {
+    max-width: 650px;
+    margin: auto;
+    color: #758098;
+    font-size: 15px;
+}
+
+/* =====================================
+   5. Main Grid Layout
+===================================== */
+
+.main-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.card {
+    background: #ffffff;
+    border-radius: 18px;
+    padding: 27px;
+    box-shadow: 0 8px 30px rgba(38, 52, 91, 0.07);
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+.section-heading h2 {
+    font-size: 21px;
+    color: #29365c;
+}
+
+.section-heading p {
+    font-size: 13px;
+    color: #8993a8;
+}
+
+.step-number {
+    background: #eeeaff;
+    color: #7657e8;
+    padding: 7px 12px;
+    border-radius: 9px;
+    font-weight: 700;
+    font-size: 13px;
+}
+
+/* =====================================
+   6. Prompt Input
+===================================== */
+
+.input-card label {
+    display: block;
+    font-size: 14px;
+    font-weight: 650;
+    margin-bottom: 10px;
+}
+
+textarea {
+    width: 100%;
+    min-height: 270px;
+    padding: 17px;
+    border: 1.5px solid #e1e5ef;
+    border-radius: 12px;
+    outline: none;
+    resize: vertical;
+    font-family: inherit;
+    font-size: 14px;
+    color: #303b55;
+    background: #fbfcff;
+    transition: 0.3s ease;
+}
+
+textarea:focus {
+    border-color: #8065ed;
+    box-shadow: 0 0 0 4px rgba(128, 101, 237, 0.1);
+}
+
+textarea::placeholder {
+    color: #aab2c2;
+}
+
+.input-footer {
+    display: flex;
+    justify-content: space-between;
+    margin: 9px 0 20px;
+    color: #929caf;
+    font-size: 12px;
+}
+
+/* =====================================
+   7. Buttons
+===================================== */
+
+.button-group {
+    display: flex;
+    gap: 9px;
+    flex-wrap: wrap;
+}
+
+button {
+    border: none;
+    border-radius: 10px;
+    padding: 12px 16px;
+    font-family: inherit;
+    font-size: 13px;
+    font-weight: 650;
+    cursor: pointer;
+    transition: all 0.25s ease;
+}
+
+button:hover {
+    transform: translateY(-3px);
+}
+
+button:active {
+    transform: translateY(0);
+}
+
+.primary-btn {
+    background: #7055df;
+    color: white;
+    flex: 1;
+}
+
+.primary-btn:hover {
+    background: #5840c1;
+    box-shadow: 0 5px 15px rgba(112, 85, 223, 0.25);
+}
+
+.sample-btn {
+    background: #e8f3ff;
+    color: #3479bd;
+}
+
+.sample-btn:hover {
+    background: #d5e9ff;
+}
+
+.clear-btn {
+    background: #fff0f0;
+    color: #d35454;
+}
+
+.clear-btn:hover {
+    background: #ffe0e0;
+}
+
+/* =====================================
+   8. Error and Information Messages
+===================================== */
+
+.error-message {
+    display: none;
+    background: #fff0f0;
+    color: #d44343;
+    padding: 10px 13px;
+    border-radius: 8px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.info-box {
+    display: flex;
+    gap: 10px;
+    background: #f3f0ff;
+    padding: 14px;
+    border-radius: 10px;
+    margin-top: 22px;
+    color: #6755a9;
+    font-size: 12px;
+}
+
+/* =====================================
+   9. Score Section
+===================================== */
+
+.score-box {
+    background: linear-gradient(135deg, #f0edff, #e8f3ff);
+    padding: 22px;
+    border-radius: 14px;
+    margin-bottom: 27px;
+}
+
+.score-header {
+    display: flex;
+    justify-content: space-between;
+    color: #596486;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.score-label {
+    font-size: 10px;
+    letter-spacing: 1px;
+}
+
+.score-display {
+    margin: 12px 0;
+    color: #6650d5;
+}
+
+#scoreValue {
+    font-size: 49px;
+    font-weight: 800;
+    transition: 0.3s;
+}
+
+.score-total {
+    font-size: 20px;
+    color: #9a9eb1;
+}
+
+.progress-track {
+    height: 11px;
+    background: #dcd9ef;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar {
+    width: 0%;
+    height: 100%;
+    background: linear-gradient(90deg, #7156df, #43c8a6);
+    border-radius: 20px;
+    transition: width 1s ease;
+}
+
+.rating {
+    margin-top: 13px;
+    font-size: 14px;
+    font-weight: 750;
+    color: #6650d5;
+}
+
+/* =====================================
+   10. Component Checklist
+===================================== */
+
+.component-section h3,
+.suggestions-section h3 {
+    font-size: 16px;
+    margin-bottom: 14px;
+    color: #303c5b;
+}
+
+.component-list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.component-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 12px;
+    background: #f8f9fd;
+    border: 1px solid #edf0f6;
+    border-radius: 11px;
+    transition: 0.3s;
+}
+
+.component-item.detected {
+    background: #edfaf3;
+    border-color: #b7ebcd;
+}
+
+.component-item.missing {
+    background: #fff2f1;
+    border-color: #f3c8c4;
+}
+
+.component-icon {
+    font-size: 19px;
+}
+
+.component-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.component-info strong {
+    display: block;
+    font-size: 13px;
+}
+
+.component-info small {
+    display: block;
+    color: #929caf;
+    font-size: 10px;
+}
+
+.status {
+    font-size: 19px;
+    font-weight: 800;
+}
+
+.detected .status {
+    color: #20a464;
+}
+
+.missing .status {
+    color: #e04c4c;
+}
+
+.marks {
+    font-size: 11px;
+    color: #7e8799;
+    white-space: nowrap;
+}
+
+/* =====================================
+   11. Suggestions
+===================================== */
+
+.suggestions-section {
+    margin-top: 27px;
+}
+
+.suggestions-box {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+}
+
+.empty-suggestion {
+    background: #f8f9fd;
+    color: #929caf;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.suggestion-item {
+    background: #fff8e9;
+    border-left: 4px solid #e9b34c;
+    border-radius: 8px;
+    padding: 12px;
+    font-size: 12px;
+    color: #756039;
+    animation: fadeIn 0.4s ease;
+}
+
+.suggestion-item strong {
+    display: block;
+    margin-bottom: 3px;
+}
+
+/* =====================================
+   12. Footer
+===================================== */
+
+footer {
+    text-align: center;
+    padding: 35px 10px;
+    color: #929caf;
+    font-size: 12px;
+}
+
+footer span {
+    display: block;
+    margin-top: 5px;
+    font-size: 11px;
+}
+
+/* =====================================
+   13. Animations
+===================================== */
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* =====================================
+   14. Responsive Design
+===================================== */
+
+@media (max-width: 900px) {
+
+    .main-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .hero {
+        padding-top: 35px;
+    }
+
+}
+
+@media (max-width: 550px) {
+
+    .header {
+        padding: 0 5%;
+        height: 65px;
+    }
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .header-tag {
+        font-size: 10px;
+        padding: 6px 10px;
+    }
+
+    .container {
+        width: 94%;
+    }
+
+    .card {
+        padding: 19px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hero p {
+        font-size: 13px;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .button-group button {
+        width: 100%;
+    }
+
+    textarea {
+        min-height: 230px;
+    }
+
+    .component-item {
+        gap: 7px;
+        padding: 10px 7px;
+    }
+
+    .component-info small {
+        font-size: 9px;
+    }
+
+    .marks {
+        font-size: 10px;
+    }
+
+}
